@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#04111e">
+<title>深海郵便局｜ちゃぴのすけ</title>
+<style>
+*{box-sizing:border-box}
+html,body,#stage{margin:0;width:100%;height:100%;overflow:hidden}
+body{background:#050f1e;color:#dbeeed;font:16px system-ui,sans-serif}
+#stage{position:fixed;inset:0}
+canvas{display:block;touch-action:manipulation;cursor:crosshair}
+#guide{position:fixed;z-index:1;pointer-events:none;text-align:center;inset-inline:16px;bottom:calc(19px + env(safe-area-inset-bottom,0px));margin:0;color:#dbeeed;font-weight:500;font-size:15px;letter-spacing:.04em;text-shadow:0 0 7px #030f19,0 1px 4px #030f19}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fallback{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;max-width:80%}
+</style>
+<main id="stage" aria-label="ちゃぴのすけの深海遊泳" aria-describedby="guide"></main>
+<p id="guide">タップすると、そこへ泳ぐよ</p>
+<p id="status" class="sr-only" aria-live="polite">ちゃぴのすけを読み込み中…</p>
+<button id="pause" hidden disabled>一時停止</button>
+<noscript><p class="fallback">このサイトにはJavaScriptが必要です。</p></noscript>
+<script src="./swim-motion.js"></script>
+<script src="./stroke-cycle.js"></script>
+<script src="./fallback.js?v=6"></script>
+<script type="module" src="./boot.js?v=5"></script>
+</html>
